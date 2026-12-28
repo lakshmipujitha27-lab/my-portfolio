@@ -1,0 +1,389 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NP | N.Lakshmi Pujitha</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --pink: #ff4fa3;
+    --light: #ffb5d6;
+    --dark: #100d13;
+    --card: #211923;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: var(--dark);
+    color: white;
+    line-height: 1.7;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 8%;
+    background: #17121b;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    border-bottom: 1px solid #352536;
+}
+
+.logo {
+    color: var(--pink);
+    font-size: 26px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 18px;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: var(--pink);
+}
+
+section {
+    padding: 75px 9%;
+}
+
+.home {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.home h1 {
+    font-size: clamp(32px, 6vw, 55px);
+    margin: 12px 0;
+}
+
+.home h1 span {
+    color: var(--pink);
+}
+
+.home p {
+    color: #c8bdca;
+    max-width: 650px;
+    margin: auto;
+}
+
+.tag {
+    color: var(--pink);
+    letter-spacing: 3px;
+    font-weight: bold;
+}
+
+.btn {
+    display: inline-block;
+    background: var(--pink);
+    color: #160e16;
+    padding: 11px 24px;
+    border-radius: 25px;
+    margin-top: 24px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.btn:hover {
+    background: var(--light);
+}
+
+.heading {
+    color: var(--pink);
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 35px;
+}
+
+.about, .skills, .contact {
+    background: #19131d;
+}
+
+.about {
+    text-align: center;
+}
+
+.about p {
+    max-width: 750px;
+    margin: auto;
+    color: #d5cbd7;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: var(--card);
+    padding: 25px;
+    border: 1px solid #392638;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: var(--pink);
+}
+
+.card h3 {
+    color: var(--pink);
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #d2c7d3;
+    font-size: 14px;
+}
+
+.skill {
+    background: #342535;
+    color: var(--light);
+    display: inline-block;
+    padding: 10px 19px;
+    margin: 7px;
+    border-radius: 20px;
+    border: 1px solid #68405b;
+}
+
+.contact {
+    text-align: center;
+}
+
+.contact p {
+    color: #d5cbd7;
+}
+
+footer {
+    background: #0b090d;
+    text-align: center;
+    padding: 22px;
+    color: #aaa;
+    font-size: 13px;
+}
+
+footer span {
+    color: var(--pink);
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+    }
+
+    nav a {
+        margin: 0;
+        font-size: 12px;
+    }
+
+    section {
+        padding: 55px 6%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">NP.</div>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="home" id="home">
+    <div>
+        <p class="tag">WELCOME TO MY PORTFOLIO</p>
+        <h1>Hi, I'm <span>N.Lakshmi Pujitha</span></h1>
+        <h2>Computer Science Engineering Student</h2>
+        <p>
+            An enthusiastic learner, creative thinker and aspiring
+            technology professional. Exploring programming,
+            Artificial Intelligence and innovative ideas.
+        </p>
+        <a href="#about" class="btn">Discover More</a>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2 class="heading">About Me</h2>
+    <p>
+        I am N.Lakshmi Pujitha, currently pursuing my B.Tech
+        in Computer Science and Engineering at Sanskrithi
+        School of Engineering.
+        <br><br>
+        I am a fast learner, enthusiastic about learning new
+        technologies and interested in developing my technical
+        and communication skills.
+        I believe in teamwork, creativity and continuous learning.
+        <br><br>
+        My goal is to build innovative solutions and grow
+        as a technology professional.
+    </p>
+</section>
+
+<section id="education">
+    <h2 class="heading">My Education</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>B.Tech - CSE</h3>
+            <p>Sanskrithi School of Engineering</p>
+            <p>Currently pursuing 3rd year</p>
+        </div>
+
+        <div class="card">
+            <h3>Intermediate - MPC</h3>
+            <p>Score: 898 / 1000</p>
+        </div>
+
+        <div class="card">
+            <h3>SSC</h3>
+            <p>Score: 551 / 600</p>
+        </div>
+    </div>
+</section>
+
+<section class="skills" id="skills">
+    <h2 class="heading">Technical Skills</h2>
+    <div style="text-align:center">
+        <span class="skill">Python</span>
+        <span class="skill">C Language</span>
+        <span class="skill">Java</span>
+        <span class="skill">HTML</span>
+        <span class="skill">VS Code</span>
+        <span class="skill">Jupyter Notebook</span>
+        <span class="skill">Git</span>
+        <span class="skill">MS Office</span>
+    </div>
+
+    <h2 class="heading" style="margin-top:45px">
+        Soft Skills
+    </h2>
+    <div style="text-align:center">
+        <span class="skill">Communication</span>
+        <span class="skill">Teamwork</span>
+        <span class="skill">Leadership</span>
+        <span class="skill">Creativity</span>
+        <span class="skill">Presentation</span>
+    </div>
+</section>
+
+<section id="projects">
+    <h2 class="heading">My Projects</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>AI-Based Waste Classification</h3>
+            <p>
+                A team project focused on identifying waste
+                materials using Artificial Intelligence and
+                classifying them into degradable and
+                non-degradable categories.
+            </p>
+            <p><br><b>Technologies:</b> AI, Machine Learning</p>
+        </div>
+
+        <div class="card">
+            <h3>Organic & Inorganic Waste</h3>
+            <p>
+                An academic mini-project focused on
+                understanding and differentiating organic
+                and inorganic waste materials.
+            </p>
+        </div>
+    </div>
+</section>
+
+<section class="skills" id="certifications">
+    <h2 class="heading">Workshops & Certifications</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>NPTEL</h3>
+            <p>Completed NPTEL certification.</p>
+        </div>
+
+        <div class="card">
+            <h3>Machine Learning & AI</h3>
+            <p>Workshop participation.</p>
+        </div>
+
+        <div class="card">
+            <h3>Cyber Security Analyst</h3>
+            <p>Workshop participation.</p>
+        </div>
+
+        <div class="card">
+            <h3>IGNITRON Hackathon</h3>
+            <p>Participated in a hackathon.</p>
+        </div>
+
+        <div class="card">
+            <h3>IncuxAI by RTIH</h3>
+            <p>Participation and learning experience.</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="contact">
+    <h2 class="heading">Let's Connect</h2>
+
+    <p>
+        I am looking forward to internship opportunities
+        that help me learn, improve my skills and gain experience.
+    </p>
+
+    <a class="btn"
+       href="mailto:lakshmipujitha27@gmail.com">
+       Email Me
+    </a>
+
+    <p style="margin-top:25px">
+        Email: lakshmipujitha27@gmail.com
+    </p>
+
+    <a href="https://www.linkedin.com/"
+       target="_blank"
+       class="btn">
+       LinkedIn
+    </a>
+</section>
+
+<footer>
+    <p>© 2026 <span>N.Lakshmi Pujitha</span> | NP Portfolio</p>
+    <p>Designed with passion and creativity.</p>
+</footer>
+
+</body>
+</html>
